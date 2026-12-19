@@ -1,12 +1,13 @@
 
 # Use of Coding Agents (Codex: ASTRA 6.3)
 
-### The agent is used only for code implementation. All ideas are original except explicitly mentioned in this log.
+### The agent is used only for code implementation. All ideas are original except explicitly mentioned in this log. 
 
 ## 1. Data cleaning, parsing. (data.py)
 ## 2. Loading data into graph ready for use. (graph.py)
 ## 3. Streamlit App (app.py, pure AI generated)
 ## 4. Test Folder (Pure AI generated)
+## 5. Powerpoint for explaining SSAP
 
 # Major questions for the project:
 
