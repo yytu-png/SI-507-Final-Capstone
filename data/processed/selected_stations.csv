@@ -1,0 +1,494 @@
+scenario_id,station_id,name,latitude,longitude,arrivals,departures,activity,net,supply,demand
+weekday_morning,JC115,Grove St PATH,40.71941,-74.04309,78,11,89,67,67,0
+weekday_morning,HB101,Hoboken Terminal - Hudson St & Hudson Pl,40.73593758446329,-74.03030455112457,57,4,61,53,53,0
+weekday_morning,HB106,River St & Newark St,40.73672227316332,-74.02900660353771,27,8,35,19,19,0
+weekday_morning,JC082,Manila & 1st,40.72165072487999,-74.04288411140442,15,16,31,-1,0,1
+weekday_morning,JC109,Bergen Ave & Sip Ave,40.73100888698729,-74.06443700194359,27,4,31,23,23,0
+weekday_morning,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,40.73698221818716,-74.02778059244156,28,1,29,27,27,0
+weekday_morning,HB609,River St & 1 St,40.73721535335381,-74.02886540972803,20,9,29,11,11,0
+weekday_morning,JC098,Washington St,40.7242941,-74.0354826,19,10,29,9,9,0
+weekday_morning,HB501,Columbus Park - Clinton St & 9 St,40.74816121065146,-74.0324530005455,12,16,28,-4,0,4
+weekday_morning,JC002,Paulus Hook,40.7141454,-74.0335519,19,7,26,12,12,0
+weekday_morning,JC008,Newport Pkwy,40.7287448,-74.0321082,13,13,26,0,0,0
+weekday_morning,HB303,Clinton St & 7 St,40.74542,-74.03332,8,16,24,-8,0,8
+weekday_morning,JC009,Hamilton Park,40.727595966,-74.044247311,8,15,23,-7,0,7
+weekday_morning,JC116,Exchange Pl,40.71636596185077,-74.034343957901,19,4,23,15,15,0
+weekday_morning,JC013,Marin Light Rail,40.71458403535893,-74.04281705617905,5,17,22,-12,0,12
+weekday_morning,HB105,City Hall - Washington St & 1 St,40.73736,-74.03097,14,7,21,7,7,0
+weekday_morning,HB304,7 St & Monroe St,40.74641264837719,-74.03797701001167,8,13,21,-5,0,5
+weekday_morning,JC105,Hoboken Ave at Monmouth St,40.73520838045357,-74.04696375131607,3,18,21,-15,0,15
+weekday_morning,HB202,14 St Ferry - 14 St & Shipyard Ln,40.75296063046496,-74.02435272932053,7,12,19,-5,0,5
+weekday_morning,HB301,4 St & Grand St,40.7422579775645,-74.03511106967926,5,14,19,-9,0,9
+weekday_morning,HB611,4 St & River St,40.7408139,-74.0274062,12,7,19,5,5,0
+weekday_morning,JC052,Liberty Light Rail,40.7112423,-74.0557013,3,16,19,-13,0,13
+weekday_morning,HB402,Madison St & 1 St,40.73879,-74.0393,3,15,18,-12,0,12
+weekday_morning,JC103,Journal Square,40.73367,-74.0625,15,3,18,12,12,0
+weekday_morning,HB603,8 St & Washington St,40.74598388291562,-74.02819901704788,5,12,17,-7,0,7
+weekday_morning,HB612,Newark St & Washington St,40.73681,-74.0309,13,4,17,9,9,0
+weekday_morning,HB305,9 St HBLR - Jackson St & 8 St,40.74790720968899,-74.03841152787209,2,14,16,-12,0,12
+weekday_morning,HB407,Adams St & 2 St,40.73981372311843,-74.03690412640572,6,10,16,-4,0,4
+weekday_morning,HB409,Clinton St & Newark St,40.73743,-74.03571,11,5,16,6,6,0
+weekday_morning,JC023,Brunswick St,40.7241765,-74.0506564,2,14,16,-12,0,12
+weekday_morning,HB408,Marshall St & 2 St,40.740802,-74.042521,5,10,15,-5,0,5
+weekday_morning,JC055,McGinley Square,40.7253399253558,-74.06762212514877,5,10,15,-5,0,5
+weekday_morning,JC110,JC Medical Center,40.71539114317,-74.04969155788422,4,11,15,-7,0,7
+weekday_morning,HB502,11 St & Washington St,40.74998490907138,-74.02715027332306,5,9,14,-4,0,4
+weekday_morning,HB601,Church Sq Park - 5 St & Park Ave,40.74265933273143,-74.03223305940628,7,6,13,1,1,0
+weekday_morning,JC032,Newark Ave,40.72152515,-74.046304543,8,5,13,3,3,0
+weekday_morning,JC104,Harborside,40.7192517,-74.034234,11,2,13,9,9,0
+weekday_morning,JC006,Warren St,40.7211236,-74.03805095,7,5,12,2,2,0
+weekday_morning,JC014,Columbus Drive,40.71835519823214,-74.03891444206238,4,8,12,-4,0,4
+weekday_morning,JC038,Essex Light Rail,40.7127742,-74.0364857,3,9,12,-6,0,6
+weekday_morning,JC074,Jersey & 3rd,40.72333158646436,-74.04595255851744,3,9,12,-6,0,6
+weekday_morning,JC075,Monmouth & 6th,40.72568548362901,-74.04879033565521,2,10,12,-8,0,8
+weekday_morning,HB302,6 St & Grand St,40.7443978330956,-74.03450086712837,2,9,11,-7,0,7
+weekday_morning,HB506,Grand St & 14 St,40.75409,-74.0316,4,7,11,-3,0,3
+weekday_morning,HB608,2 St & Park Ave,40.73915272763701,-74.0330819785595,8,3,11,5,5,0
+weekday_morning,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,0,11,11,-11,0,11
+weekday_morning,JC057,Riverview Park,40.7443187,-74.0439909,2,9,11,-7,0,7
+weekday_morning,JC081,Brunswick & 6th,40.72601172964625,-74.05038893222809,1,10,11,-9,0,9
+weekday_morning,JC102,Grand St,40.71517767732029,-74.03768330812454,6,5,11,1,1,0
+weekday_morning,HB201,12 St & Sinatra Dr N,40.75060414236896,-74.02402013540268,4,6,10,-2,0,2
+weekday_morning,HB401,Southwest Park - Jackson St & Observer Hwy,40.73755127245804,-74.04166370630264,4,6,10,-2,0,2
+weekday_morning,JC003,City Hall,40.7177325,-74.043845,9,1,10,8,8,0
+weekday_morning,JC020,Baldwin at Montgomery,40.7236589,-74.0641943,2,8,10,-6,0,6
+weekday_morning,JC024,Pershing Field,40.742677141,-74.051788633,1,9,10,-8,0,8
+weekday_morning,JC059,Heights Elevator,40.74871594538023,-74.04044330120087,3,7,10,-4,0,4
+weekday_morning,JC077,Astor Place,40.71928220070702,-74.07126188278198,1,9,10,-8,0,8
+weekday_morning,HB610,Adams St & 12 St,40.751889392240685,-74.03329162748534,2,7,9,-5,0,5
+weekday_morning,HB203,Bloomfield St & 15 St,40.75453,-74.02658,5,3,8,2,2,0
+weekday_morning,HB508,Monroe St & 11 St,40.7501091128573,-74.036636745998,1,7,8,-6,0,6
+weekday_morning,JC027,Jersey & 6th St,40.72528910781132,-74.04557168483734,1,7,8,-6,0,6
+weekday_morning,JC035,Van Vorst Park,40.71848892,-74.047726625,3,5,8,-2,0,2
+weekday_morning,JC099,Montgomery St,40.71942,-74.05099,1,7,8,-6,0,6
+weekday_morning,JC034,Christ Hospital,40.734785818,-74.050443636,1,6,7,-5,0,5
+weekday_morning,JC084,Communipaw & Berry Lane,40.71435836870427,-74.06661093235016,0,7,7,-7,0,7
+weekday_morning,HB404,Mama Johnson Field - 4 St & Jackson St,40.74313993965626,-74.04004096984863,0,6,6,-6,0,6
+weekday_morning,HB602,Stevens - River Ter & 6 St,40.74313282710551,-74.02698867022991,3,3,6,0,0,0
+weekday_morning,JC019,Hilltop,40.7311689,-74.0575736,4,2,6,2,2,0
+weekday_morning,JC022,Oakland Ave,40.7376037,-74.0524783,1,5,6,-4,0,4
+weekday_morning,JC065,Dey St,40.737711,-74.066921,3,3,6,0,0,0
+weekday_morning,JC076,Dixon Mills,40.721630142638354,-74.04996782541275,1,5,6,-4,0,4
+weekday_morning,JC078,Lafayette Park,40.71346382669195,-74.06285852193832,1,5,6,-4,0,4
+weekday_morning,JC093,Fairmount Ave,40.72572613742557,-74.07195925712585,1,5,6,-4,0,4
+weekday_morning,JC095,Bergen Ave,40.722103786686034,-74.07145500183105,1,4,5,-3,0,3
+weekday_morning,JC097,York St & Marin Blvd,40.716615000830494,-74.0424120426178,1,4,5,-3,0,3
+weekday_morning,HB505,Willow Ave & 12 St,40.7518674823282,-74.03037697076797,1,3,4,-2,0,2
+weekday_morning,JC080,Leonard Gordon Park,40.74590996631558,-74.0572714805603,0,4,4,-4,0,4
+weekday_morning,JC108,Bergen Ave & Stegman St,40.70657545063453,-74.0867006778717,2,2,4,0,0,0
+weekday_morning,JC051,Union St,40.7182113,-74.0836394,0,3,3,-3,0,3
+weekday_morning,JC094,Glenwood Ave,40.72755146730012,-74.07106071710587,0,3,3,-3,0,3
+weekday_morning,JC018,5 Corners Library,40.73496102000952,-74.0595030784607,2,0,2,2,2,0
+weekday_morning,JC072,Morris Canal,40.7124188237569,-74.03852552175522,1,1,2,0,0,0
+weekday_morning,4993.02,Pearl St & Hanover Square,40.7047177,-74.00926027,1,0,1,1,1,0
+weekday_morning,5450.04,N 12 St & Bedford Ave,40.72079821,-73.95484712,1,0,1,1,1,0
+weekday_morning,6115.09,W 15 St & 10 Ave,40.74275382865903,-74.00747358798981,1,0,1,1,1,0
+weekday_morning,6578.01,W 34 St & 11 Ave,40.75594159,-74.0021163,1,0,1,1,1,0
+weekday_afternoon,JC115,Grove St PATH,40.71941,-74.04309,13,16,29,-3,0,3
+weekday_afternoon,JC008,Newport Pkwy,40.7287448,-74.0321082,11,15,26,-4,0,4
+weekday_afternoon,JC098,Washington St,40.7242941,-74.0354826,11,13,24,-2,0,2
+weekday_afternoon,HB106,River St & Newark St,40.73672227316332,-74.02900660353771,6,16,22,-10,0,10
+weekday_afternoon,HB501,Columbus Park - Clinton St & 9 St,40.74816121065146,-74.0324530005455,11,9,20,2,2,0
+weekday_afternoon,HB603,8 St & Washington St,40.74598388291562,-74.02819901704788,13,6,19,7,7,0
+weekday_afternoon,JC032,Newark Ave,40.72152515,-74.046304543,7,11,18,-4,0,4
+weekday_afternoon,JC009,Hamilton Park,40.727595966,-74.044247311,9,8,17,1,1,0
+weekday_afternoon,HB101,Hoboken Terminal - Hudson St & Hudson Pl,40.73593758446329,-74.03030455112457,8,8,16,0,0,0
+weekday_afternoon,JC116,Exchange Pl,40.71636596185077,-74.034343957901,9,7,16,2,2,0
+weekday_afternoon,JC105,Hoboken Ave at Monmouth St,40.73520838045357,-74.04696375131607,7,8,15,-1,0,1
+weekday_afternoon,HB203,Bloomfield St & 15 St,40.75453,-74.02658,7,7,14,0,0,0
+weekday_afternoon,HB601,Church Sq Park - 5 St & Park Ave,40.74265933273143,-74.03223305940628,9,5,14,4,4,0
+weekday_afternoon,HB404,Mama Johnson Field - 4 St & Jackson St,40.74313993965626,-74.04004096984863,6,7,13,-1,0,1
+weekday_afternoon,JC102,Grand St,40.71517767732029,-74.03768330812454,9,4,13,5,5,0
+weekday_afternoon,HB301,4 St & Grand St,40.7422579775645,-74.03511106967926,6,6,12,0,0,0
+weekday_afternoon,HB611,4 St & River St,40.7408139,-74.0274062,4,8,12,-4,0,4
+weekday_afternoon,JC072,Morris Canal,40.7124188237569,-74.03852552175522,6,6,12,0,0,0
+weekday_afternoon,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,40.73698221818716,-74.02778059244156,5,6,11,-1,0,1
+weekday_afternoon,HB105,City Hall - Washington St & 1 St,40.73736,-74.03097,4,7,11,-3,0,3
+weekday_afternoon,HB202,14 St Ferry - 14 St & Shipyard Ln,40.75296063046496,-74.02435272932053,6,4,10,2,2,0
+weekday_afternoon,HB408,Marshall St & 2 St,40.740802,-74.042521,6,4,10,2,2,0
+weekday_afternoon,HB502,11 St & Washington St,40.74998490907138,-74.02715027332306,5,5,10,0,0,0
+weekday_afternoon,HB506,Grand St & 14 St,40.75409,-74.0316,5,5,10,0,0,0
+weekday_afternoon,HB609,River St & 1 St,40.73721535335381,-74.02886540972803,5,5,10,0,0,0
+weekday_afternoon,JC019,Hilltop,40.7311689,-74.0575736,4,6,10,-2,0,2
+weekday_afternoon,JC082,Manila & 1st,40.72165072487999,-74.04288411140442,7,3,10,4,4,0
+weekday_afternoon,HB304,7 St & Monroe St,40.74641264837719,-74.03797701001167,5,4,9,1,1,0
+weekday_afternoon,HB402,Madison St & 1 St,40.73879,-74.0393,4,5,9,-1,0,1
+weekday_afternoon,JC014,Columbus Drive,40.71835519823214,-74.03891444206238,4,5,9,-1,0,1
+weekday_afternoon,JC024,Pershing Field,40.742677141,-74.051788633,8,1,9,7,7,0
+weekday_afternoon,JC074,Jersey & 3rd,40.72333158646436,-74.04595255851744,5,4,9,1,1,0
+weekday_afternoon,HB305,9 St HBLR - Jackson St & 8 St,40.74790720968899,-74.03841152787209,4,4,8,0,0,0
+weekday_afternoon,HB401,Southwest Park - Jackson St & Observer Hwy,40.73755127245804,-74.04166370630264,3,5,8,-2,0,2
+weekday_afternoon,HB612,Newark St & Washington St,40.73681,-74.0309,3,5,8,-2,0,2
+weekday_afternoon,JC002,Paulus Hook,40.7141454,-74.0335519,3,5,8,-2,0,2
+weekday_afternoon,JC006,Warren St,40.7211236,-74.03805095,3,5,8,-2,0,2
+weekday_afternoon,JC038,Essex Light Rail,40.7127742,-74.0364857,4,4,8,0,0,0
+weekday_afternoon,JC081,Brunswick & 6th,40.72601172964625,-74.05038893222809,5,3,8,2,2,0
+weekday_afternoon,JC109,Bergen Ave & Sip Ave,40.73100888698729,-74.06443700194359,3,5,8,-2,0,2
+weekday_afternoon,HB407,Adams St & 2 St,40.73981372311843,-74.03690412640572,3,4,7,-1,0,1
+weekday_afternoon,HB505,Willow Ave & 12 St,40.7518674823282,-74.03037697076797,3,4,7,-1,0,1
+weekday_afternoon,JC003,City Hall,40.7177325,-74.043845,3,4,7,-1,0,1
+weekday_afternoon,JC013,Marin Light Rail,40.71458403535893,-74.04281705617905,5,2,7,3,3,0
+weekday_afternoon,JC057,Riverview Park,40.7443187,-74.0439909,3,4,7,-1,0,1
+weekday_afternoon,JC104,Harborside,40.7192517,-74.034234,5,2,7,3,3,0
+weekday_afternoon,HB602,Stevens - River Ter & 6 St,40.74313282710551,-74.02698867022991,4,2,6,2,2,0
+weekday_afternoon,HB608,2 St & Park Ave,40.73915272763701,-74.0330819785595,1,5,6,-4,0,4
+weekday_afternoon,HB302,6 St & Grand St,40.7443978330956,-74.03450086712837,2,3,5,-1,0,1
+weekday_afternoon,HB303,Clinton St & 7 St,40.74542,-74.03332,4,1,5,3,3,0
+weekday_afternoon,JC055,McGinley Square,40.7253399253558,-74.06762212514877,4,1,5,3,3,0
+weekday_afternoon,JC077,Astor Place,40.71928220070702,-74.07126188278198,2,3,5,-1,0,1
+weekday_afternoon,JC095,Bergen Ave,40.722103786686034,-74.07145500183105,3,2,5,1,1,0
+weekday_afternoon,JC097,York St & Marin Blvd,40.716615000830494,-74.0424120426178,3,2,5,1,1,0
+weekday_afternoon,JC099,Montgomery St,40.71942,-74.05099,1,4,5,-3,0,3
+weekday_afternoon,HB409,Clinton St & Newark St,40.73743,-74.03571,3,1,4,2,2,0
+weekday_afternoon,JC022,Oakland Ave,40.7376037,-74.0524783,1,3,4,-2,0,2
+weekday_afternoon,JC034,Christ Hospital,40.734785818,-74.050443636,2,2,4,0,0,0
+weekday_afternoon,JC035,Van Vorst Park,40.71848892,-74.047726625,2,2,4,0,0,0
+weekday_afternoon,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,2,2,4,0,0,0
+weekday_afternoon,JC076,Dixon Mills,40.721630142638354,-74.04996782541275,2,2,4,0,0,0
+weekday_afternoon,JC078,Lafayette Park,40.71346382669195,-74.06285852193832,2,2,4,0,0,0
+weekday_afternoon,HB201,12 St & Sinatra Dr N,40.75060414236896,-74.02402013540268,2,1,3,1,1,0
+weekday_afternoon,HB508,Monroe St & 11 St,40.7501091128573,-74.036636745998,1,2,3,-1,0,1
+weekday_afternoon,JC018,5 Corners Library,40.73496102000952,-74.0595030784607,2,1,3,1,1,0
+weekday_afternoon,JC023,Brunswick St,40.7241765,-74.0506564,2,1,3,1,1,0
+weekday_afternoon,JC103,Journal Square,40.73367,-74.0625,1,2,3,-1,0,1
+weekday_afternoon,HB610,Adams St & 12 St,40.751889392240685,-74.03329162748534,1,1,2,0,0,0
+weekday_afternoon,JC027,Jersey & 6th St,40.72528910781132,-74.04557168483734,1,1,2,0,0,0
+weekday_afternoon,JC052,Liberty Light Rail,40.7112423,-74.0557013,1,1,2,0,0,0
+weekday_afternoon,JC059,Heights Elevator,40.74871594538023,-74.04044330120087,1,1,2,0,0,0
+weekday_afternoon,JC065,Dey St,40.737711,-74.066921,1,1,2,0,0,0
+weekday_afternoon,JC075,Monmouth & 6th,40.72568548362901,-74.04879033565521,2,0,2,2,2,0
+weekday_afternoon,JC093,Fairmount Ave,40.72572613742557,-74.07195925712585,1,1,2,0,0,0
+weekday_afternoon,JC020,Baldwin at Montgomery,40.7236589,-74.0641943,0,1,1,-1,0,1
+weekday_afternoon,JC080,Leonard Gordon Park,40.74590996631558,-74.0572714805603,0,1,1,-1,0,1
+weekday_afternoon,JC094,Glenwood Ave,40.72755146730012,-74.07106071710587,1,0,1,1,1,0
+weekday_afternoon,JC107,Grant Ave & MLK Dr,40.70919832245443,-74.08084273338318,0,1,1,-1,0,1
+weekday_afternoon,JC110,JC Medical Center,40.71539114317,-74.04969155788422,1,0,1,1,1,0
+weekday_evening,JC115,Grove St PATH,40.71941,-74.04309,25,92,117,-67,0,67
+weekday_evening,HB106,River St & Newark St,40.73672227316332,-74.02900660353771,39,55,94,-16,0,16
+weekday_evening,HB101,Hoboken Terminal - Hudson St & Hudson Pl,40.73593758446329,-74.03030455112457,18,67,85,-49,0,49
+weekday_evening,JC105,Hoboken Ave at Monmouth St,40.73520838045357,-74.04696375131607,33,15,48,18,18,0
+weekday_evening,JC109,Bergen Ave & Sip Ave,40.73100888698729,-74.06443700194359,11,34,45,-23,0,23
+weekday_evening,JC116,Exchange Pl,40.71636596185077,-74.034343957901,11,34,45,-23,0,23
+weekday_evening,HB603,8 St & Washington St,40.74598388291562,-74.02819901704788,29,15,44,14,14,0
+weekday_evening,JC009,Hamilton Park,40.727595966,-74.044247311,29,14,43,15,15,0
+weekday_evening,JC098,Washington St,40.7242941,-74.0354826,15,23,38,-8,0,8
+weekday_evening,HB105,City Hall - Washington St & 1 St,40.73736,-74.03097,16,20,36,-4,0,4
+weekday_evening,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,40.73698221818716,-74.02778059244156,8,27,35,-19,0,19
+weekday_evening,HB409,Clinton St & Newark St,40.73743,-74.03571,16,19,35,-3,0,3
+weekday_evening,HB305,9 St HBLR - Jackson St & 8 St,40.74790720968899,-74.03841152787209,19,15,34,4,4,0
+weekday_evening,JC013,Marin Light Rail,40.71458403535893,-74.04281705617905,25,9,34,16,16,0
+weekday_evening,HB609,River St & 1 St,40.73721535335381,-74.02886540972803,6,26,32,-20,0,20
+weekday_evening,HB201,12 St & Sinatra Dr N,40.75060414236896,-74.02402013540268,19,11,30,8,8,0
+weekday_evening,HB202,14 St Ferry - 14 St & Shipyard Ln,40.75296063046496,-74.02435272932053,10,20,30,-10,0,10
+weekday_evening,HB402,Madison St & 1 St,40.73879,-74.0393,21,8,29,13,13,0
+weekday_evening,HB502,11 St & Washington St,40.74998490907138,-74.02715027332306,15,14,29,1,1,0
+weekday_evening,HB506,Grand St & 14 St,40.75409,-74.0316,17,12,29,5,5,0
+weekday_evening,HB203,Bloomfield St & 15 St,40.75453,-74.02658,16,12,28,4,4,0
+weekday_evening,HB501,Columbus Park - Clinton St & 9 St,40.74816121065146,-74.0324530005455,21,7,28,14,14,0
+weekday_evening,HB408,Marshall St & 2 St,40.740802,-74.042521,15,12,27,3,3,0
+weekday_evening,HB612,Newark St & Washington St,40.73681,-74.0309,4,23,27,-19,0,19
+weekday_evening,JC052,Liberty Light Rail,40.7112423,-74.0557013,18,9,27,9,9,0
+weekday_evening,JC006,Warren St,40.7211236,-74.03805095,14,12,26,2,2,0
+weekday_evening,JC008,Newport Pkwy,40.7287448,-74.0321082,11,15,26,-4,0,4
+weekday_evening,JC103,Journal Square,40.73367,-74.0625,6,19,25,-13,0,13
+weekday_evening,HB303,Clinton St & 7 St,40.74542,-74.03332,16,8,24,8,8,0
+weekday_evening,JC024,Pershing Field,40.742677141,-74.051788633,11,13,24,-2,0,2
+weekday_evening,JC082,Manila & 1st,40.72165072487999,-74.04288411140442,8,16,24,-8,0,8
+weekday_evening,HB401,Southwest Park - Jackson St & Observer Hwy,40.73755127245804,-74.04166370630264,16,7,23,9,9,0
+weekday_evening,HB508,Monroe St & 11 St,40.7501091128573,-74.036636745998,11,10,21,1,1,0
+weekday_evening,HB304,7 St & Monroe St,40.74641264837719,-74.03797701001167,14,6,20,8,8,0
+weekday_evening,JC072,Morris Canal,40.7124188237569,-74.03852552175522,14,6,20,8,8,0
+weekday_evening,JC002,Paulus Hook,40.7141454,-74.0335519,5,14,19,-9,0,9
+weekday_evening,JC035,Van Vorst Park,40.71848892,-74.047726625,12,7,19,5,5,0
+weekday_evening,JC081,Brunswick & 6th,40.72601172964625,-74.05038893222809,13,6,19,7,7,0
+weekday_evening,HB404,Mama Johnson Field - 4 St & Jackson St,40.74313993965626,-74.04004096984863,13,5,18,8,8,0
+weekday_evening,JC014,Columbus Drive,40.71835519823214,-74.03891444206238,10,8,18,2,2,0
+weekday_evening,JC078,Lafayette Park,40.71346382669195,-74.06285852193832,13,5,18,8,8,0
+weekday_evening,HB407,Adams St & 2 St,40.73981372311843,-74.03690412640572,13,4,17,9,9,0
+weekday_evening,JC003,City Hall,40.7177325,-74.043845,10,7,17,3,3,0
+weekday_evening,JC020,Baldwin at Montgomery,40.7236589,-74.0641943,12,5,17,7,7,0
+weekday_evening,JC023,Brunswick St,40.7241765,-74.0506564,12,5,17,7,7,0
+weekday_evening,JC032,Newark Ave,40.72152515,-74.046304543,9,8,17,1,1,0
+weekday_evening,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,13,4,17,9,9,0
+weekday_evening,HB601,Church Sq Park - 5 St & Park Ave,40.74265933273143,-74.03223305940628,10,6,16,4,4,0
+weekday_evening,JC074,Jersey & 3rd,40.72333158646436,-74.04595255851744,9,7,16,2,2,0
+weekday_evening,JC104,Harborside,40.7192517,-74.034234,4,12,16,-8,0,8
+weekday_evening,HB505,Willow Ave & 12 St,40.7518674823282,-74.03037697076797,7,8,15,-1,0,1
+weekday_evening,HB611,4 St & River St,40.7408139,-74.0274062,6,9,15,-3,0,3
+weekday_evening,JC095,Bergen Ave,40.722103786686034,-74.07145500183105,9,6,15,3,3,0
+weekday_evening,JC102,Grand St,40.71517767732029,-74.03768330812454,8,7,15,1,1,0
+weekday_evening,HB301,4 St & Grand St,40.7422579775645,-74.03511106967926,11,3,14,8,8,0
+weekday_evening,HB608,2 St & Park Ave,40.73915272763701,-74.0330819785595,6,7,13,-1,0,1
+weekday_evening,JC055,McGinley Square,40.7253399253558,-74.06762212514877,8,5,13,3,3,0
+weekday_evening,HB302,6 St & Grand St,40.7443978330956,-74.03450086712837,8,4,12,4,4,0
+weekday_evening,HB610,Adams St & 12 St,40.751889392240685,-74.03329162748534,8,4,12,4,4,0
+weekday_evening,JC022,Oakland Ave,40.7376037,-74.0524783,7,4,11,3,3,0
+weekday_evening,JC093,Fairmount Ave,40.72572613742557,-74.07195925712585,4,7,11,-3,0,3
+weekday_evening,HB602,Stevens - River Ter & 6 St,40.74313282710551,-74.02698867022991,2,8,10,-6,0,6
+weekday_evening,JC057,Riverview Park,40.7443187,-74.0439909,6,4,10,2,2,0
+weekday_evening,JC065,Dey St,40.737711,-74.066921,6,4,10,2,2,0
+weekday_evening,JC075,Monmouth & 6th,40.72568548362901,-74.04879033565521,8,2,10,6,6,0
+weekday_evening,JC097,York St & Marin Blvd,40.716615000830494,-74.0424120426178,8,2,10,6,6,0
+weekday_evening,JC110,JC Medical Center,40.71539114317,-74.04969155788422,5,4,9,1,1,0
+weekday_evening,JC027,Jersey & 6th St,40.72528910781132,-74.04557168483734,6,2,8,4,4,0
+weekday_evening,JC018,5 Corners Library,40.73496102000952,-74.0595030784607,1,6,7,-5,0,5
+weekday_evening,JC034,Christ Hospital,40.734785818,-74.050443636,3,4,7,-1,0,1
+weekday_evening,JC051,Union St,40.7182113,-74.0836394,5,2,7,3,3,0
+weekday_evening,JC084,Communipaw & Berry Lane,40.71435836870427,-74.06661093235016,5,2,7,3,3,0
+weekday_evening,JC019,Hilltop,40.7311689,-74.0575736,2,4,6,-2,0,2
+weekday_evening,JC076,Dixon Mills,40.721630142638354,-74.04996782541275,5,1,6,4,4,0
+weekday_evening,JC077,Astor Place,40.71928220070702,-74.07126188278198,3,3,6,0,0,0
+weekday_evening,JC080,Leonard Gordon Park,40.74590996631558,-74.0572714805603,6,0,6,6,6,0
+weekday_evening,JC038,Essex Light Rail,40.7127742,-74.0364857,3,2,5,1,1,0
+weekday_evening,JC059,Heights Elevator,40.74871594538023,-74.04044330120087,3,2,5,1,1,0
+weekday_evening,JC094,Glenwood Ave,40.72755146730012,-74.07106071710587,3,2,5,1,1,0
+weekday_evening,JC063,Jackson Square,40.71113,-74.0789,2,2,4,0,0,0
+weekday_evening,JC108,Bergen Ave & Stegman St,40.70657545063453,-74.0867006778717,2,1,3,1,1,0
+weekday_evening,JC099,Montgomery St,40.71942,-74.05099,2,0,2,2,2,0
+weekday_evening,4628.07,Myrtle Ave & Fleet Pl,40.693534,-73.981909,1,0,1,1,1,0
+weekend_morning,JC115,Grove St PATH,40.71941,-74.04309,34,11,45,23,23,0
+weekend_morning,JC006,Warren St,40.7211236,-74.03805095,11,17,28,-6,0,6
+weekend_morning,JC009,Hamilton Park,40.727595966,-74.044247311,11,12,23,-1,0,1
+weekend_morning,HB106,River St & Newark St,40.73672227316332,-74.02900660353771,13,8,21,5,5,0
+weekend_morning,HB408,Marshall St & 2 St,40.740802,-74.042521,6,14,20,-8,0,8
+weekend_morning,HB201,12 St & Sinatra Dr N,40.75060414236896,-74.02402013540268,9,9,18,0,0,0
+weekend_morning,JC109,Bergen Ave & Sip Ave,40.73100888698729,-74.06443700194359,15,3,18,12,12,0
+weekend_morning,HB202,14 St Ferry - 14 St & Shipyard Ln,40.75296063046496,-74.02435272932053,8,8,16,0,0,0
+weekend_morning,JC052,Liberty Light Rail,40.7112423,-74.0557013,2,14,16,-12,0,12
+weekend_morning,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,7,9,16,-2,0,2
+weekend_morning,HB203,Bloomfield St & 15 St,40.75453,-74.02658,8,7,15,1,1,0
+weekend_morning,HB506,Grand St & 14 St,40.75409,-74.0316,8,7,15,1,1,0
+weekend_morning,JC008,Newport Pkwy,40.7287448,-74.0321082,7,8,15,-1,0,1
+weekend_morning,JC014,Columbus Drive,40.71835519823214,-74.03891444206238,7,7,14,0,0,0
+weekend_morning,HB101,Hoboken Terminal - Hudson St & Hudson Pl,40.73593758446329,-74.03030455112457,10,3,13,7,7,0
+weekend_morning,HB105,City Hall - Washington St & 1 St,40.73736,-74.03097,9,4,13,5,5,0
+weekend_morning,HB502,11 St & Washington St,40.74998490907138,-74.02715027332306,4,9,13,-5,0,5
+weekend_morning,JC013,Marin Light Rail,40.71458403535893,-74.04281705617905,6,7,13,-1,0,1
+weekend_morning,JC098,Washington St,40.7242941,-74.0354826,6,7,13,-1,0,1
+weekend_morning,JC116,Exchange Pl,40.71636596185077,-74.034343957901,10,3,13,7,7,0
+weekend_morning,HB305,9 St HBLR - Jackson St & 8 St,40.74790720968899,-74.03841152787209,5,7,12,-2,0,2
+weekend_morning,HB402,Madison St & 1 St,40.73879,-74.0393,2,10,12,-8,0,8
+weekend_morning,HB501,Columbus Park - Clinton St & 9 St,40.74816121065146,-74.0324530005455,6,6,12,0,0,0
+weekend_morning,JC023,Brunswick St,40.7241765,-74.0506564,5,7,12,-2,0,2
+weekend_morning,JC110,JC Medical Center,40.71539114317,-74.04969155788422,4,8,12,-4,0,4
+weekend_morning,HB302,6 St & Grand St,40.7443978330956,-74.03450086712837,3,7,10,-4,0,4
+weekend_morning,JC020,Baldwin at Montgomery,40.7236589,-74.0641943,1,9,10,-8,0,8
+weekend_morning,JC034,Christ Hospital,40.734785818,-74.050443636,2,8,10,-6,0,6
+weekend_morning,HB401,Southwest Park - Jackson St & Observer Hwy,40.73755127245804,-74.04166370630264,4,5,9,-1,0,1
+weekend_morning,HB601,Church Sq Park - 5 St & Park Ave,40.74265933273143,-74.03223305940628,7,2,9,5,5,0
+weekend_morning,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,40.73698221818716,-74.02778059244156,6,2,8,4,4,0
+weekend_morning,HB603,8 St & Washington St,40.74598388291562,-74.02819901704788,3,5,8,-2,0,2
+weekend_morning,HB612,Newark St & Washington St,40.73681,-74.0309,5,3,8,2,2,0
+weekend_morning,JC035,Van Vorst Park,40.71848892,-74.047726625,3,5,8,-2,0,2
+weekend_morning,JC105,Hoboken Ave at Monmouth St,40.73520838045357,-74.04696375131607,3,5,8,-2,0,2
+weekend_morning,HB304,7 St & Monroe St,40.74641264837719,-74.03797701001167,3,4,7,-1,0,1
+weekend_morning,HB407,Adams St & 2 St,40.73981372311843,-74.03690412640572,1,6,7,-5,0,5
+weekend_morning,HB609,River St & 1 St,40.73721535335381,-74.02886540972803,5,2,7,3,3,0
+weekend_morning,JC102,Grand St,40.71517767732029,-74.03768330812454,3,4,7,-1,0,1
+weekend_morning,JC032,Newark Ave,40.72152515,-74.046304543,4,2,6,2,2,0
+weekend_morning,JC038,Essex Light Rail,40.7127742,-74.0364857,4,2,6,2,2,0
+weekend_morning,HB610,Adams St & 12 St,40.751889392240685,-74.03329162748534,3,2,5,1,1,0
+weekend_morning,JC003,City Hall,40.7177325,-74.043845,2,3,5,-1,0,1
+weekend_morning,JC019,Hilltop,40.7311689,-74.0575736,4,1,5,3,3,0
+weekend_morning,JC022,Oakland Ave,40.7376037,-74.0524783,1,4,5,-3,0,3
+weekend_morning,JC057,Riverview Park,40.7443187,-74.0439909,2,3,5,-1,0,1
+weekend_morning,JC059,Heights Elevator,40.74871594538023,-74.04044330120087,1,4,5,-3,0,3
+weekend_morning,JC072,Morris Canal,40.7124188237569,-74.03852552175522,2,3,5,-1,0,1
+weekend_morning,JC077,Astor Place,40.71928220070702,-74.07126188278198,1,4,5,-3,0,3
+weekend_morning,JC081,Brunswick & 6th,40.72601172964625,-74.05038893222809,1,4,5,-3,0,3
+weekend_morning,JC084,Communipaw & Berry Lane,40.71435836870427,-74.06661093235016,2,3,5,-1,0,1
+weekend_morning,JC094,Glenwood Ave,40.72755146730012,-74.07106071710587,1,4,5,-3,0,3
+weekend_morning,JC095,Bergen Ave,40.722103786686034,-74.07145500183105,0,5,5,-5,0,5
+weekend_morning,JC104,Harborside,40.7192517,-74.034234,2,3,5,-1,0,1
+weekend_morning,HB303,Clinton St & 7 St,40.74542,-74.03332,1,3,4,-2,0,2
+weekend_morning,HB404,Mama Johnson Field - 4 St & Jackson St,40.74313993965626,-74.04004096984863,3,1,4,2,2,0
+weekend_morning,HB508,Monroe St & 11 St,40.7501091128573,-74.036636745998,1,3,4,-2,0,2
+weekend_morning,HB611,4 St & River St,40.7408139,-74.0274062,3,1,4,2,2,0
+weekend_morning,JC027,Jersey & 6th St,40.72528910781132,-74.04557168483734,0,4,4,-4,0,4
+weekend_morning,JC074,Jersey & 3rd,40.72333158646436,-74.04595255851744,1,3,4,-2,0,2
+weekend_morning,JC075,Monmouth & 6th,40.72568548362901,-74.04879033565521,1,3,4,-2,0,2
+weekend_morning,JC078,Lafayette Park,40.71346382669195,-74.06285852193832,1,3,4,-2,0,2
+weekend_morning,JC093,Fairmount Ave,40.72572613742557,-74.07195925712585,2,2,4,0,0,0
+weekend_morning,JC099,Montgomery St,40.71942,-74.05099,1,3,4,-2,0,2
+weekend_morning,HB301,4 St & Grand St,40.7422579775645,-74.03511106967926,2,1,3,1,1,0
+weekend_morning,HB409,Clinton St & Newark St,40.73743,-74.03571,1,2,3,-1,0,1
+weekend_morning,HB505,Willow Ave & 12 St,40.7518674823282,-74.03037697076797,3,0,3,3,3,0
+weekend_morning,HB602,Stevens - River Ter & 6 St,40.74313282710551,-74.02698867022991,1,2,3,-1,0,1
+weekend_morning,HB608,2 St & Park Ave,40.73915272763701,-74.0330819785595,2,1,3,1,1,0
+weekend_morning,JC024,Pershing Field,40.742677141,-74.051788633,0,3,3,-3,0,3
+weekend_morning,JC076,Dixon Mills,40.721630142638354,-74.04996782541275,1,2,3,-1,0,1
+weekend_morning,JC065,Dey St,40.737711,-74.066921,1,1,2,0,0,0
+weekend_morning,JC097,York St & Marin Blvd,40.716615000830494,-74.0424120426178,1,1,2,0,0,0
+weekend_morning,JC103,Journal Square,40.73367,-74.0625,2,0,2,2,2,0
+weekend_morning,JC108,Bergen Ave & Stegman St,40.70657545063453,-74.0867006778717,2,0,2,2,2,0
+weekend_morning,JC002,Paulus Hook,40.7141454,-74.0335519,0,1,1,-1,0,1
+weekend_morning,JC018,5 Corners Library,40.73496102000952,-74.0595030784607,1,0,1,1,1,0
+weekend_morning,JC051,Union St,40.7182113,-74.0836394,0,1,1,-1,0,1
+weekend_morning,JC055,McGinley Square,40.7253399253558,-74.06762212514877,0,1,1,-1,0,1
+weekend_morning,JC080,Leonard Gordon Park,40.74590996631558,-74.0572714805603,0,1,1,-1,0,1
+weekend_afternoon,JC008,Newport Pkwy,40.7287448,-74.0321082,24,19,43,5,5,0
+weekend_afternoon,JC013,Marin Light Rail,40.71458403535893,-74.04281705617905,24,17,41,7,7,0
+weekend_afternoon,JC115,Grove St PATH,40.71941,-74.04309,26,15,41,11,11,0
+weekend_afternoon,HB106,River St & Newark St,40.73672227316332,-74.02900660353771,20,20,40,0,0,0
+weekend_afternoon,HB305,9 St HBLR - Jackson St & 8 St,40.74790720968899,-74.03841152787209,15,25,40,-10,0,10
+weekend_afternoon,JC098,Washington St,40.7242941,-74.0354826,23,16,39,7,7,0
+weekend_afternoon,JC116,Exchange Pl,40.71636596185077,-74.034343957901,17,18,35,-1,0,1
+weekend_afternoon,JC109,Bergen Ave & Sip Ave,40.73100888698729,-74.06443700194359,16,16,32,0,0,0
+weekend_afternoon,HB101,Hoboken Terminal - Hudson St & Hudson Pl,40.73593758446329,-74.03030455112457,19,12,31,7,7,0
+weekend_afternoon,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,40.73698221818716,-74.02778059244156,13,16,29,-3,0,3
+weekend_afternoon,HB201,12 St & Sinatra Dr N,40.75060414236896,-74.02402013540268,17,12,29,5,5,0
+weekend_afternoon,JC052,Liberty Light Rail,40.7112423,-74.0557013,14,15,29,-1,0,1
+weekend_afternoon,HB502,11 St & Washington St,40.74998490907138,-74.02715027332306,15,13,28,2,2,0
+weekend_afternoon,HB609,River St & 1 St,40.73721535335381,-74.02886540972803,13,14,27,-1,0,1
+weekend_afternoon,HB612,Newark St & Washington St,40.73681,-74.0309,16,7,23,9,9,0
+weekend_afternoon,HB506,Grand St & 14 St,40.75409,-74.0316,9,12,21,-3,0,3
+weekend_afternoon,JC032,Newark Ave,40.72152515,-74.046304543,10,11,21,-1,0,1
+weekend_afternoon,HB202,14 St Ferry - 14 St & Shipyard Ln,40.75296063046496,-74.02435272932053,8,12,20,-4,0,4
+weekend_afternoon,HB203,Bloomfield St & 15 St,40.75453,-74.02658,12,8,20,4,4,0
+weekend_afternoon,HB303,Clinton St & 7 St,40.74542,-74.03332,10,10,20,0,0,0
+weekend_afternoon,HB501,Columbus Park - Clinton St & 9 St,40.74816121065146,-74.0324530005455,6,14,20,-8,0,8
+weekend_afternoon,JC035,Van Vorst Park,40.71848892,-74.047726625,11,9,20,2,2,0
+weekend_afternoon,HB611,4 St & River St,40.7408139,-74.0274062,9,10,19,-1,0,1
+weekend_afternoon,JC105,Hoboken Ave at Monmouth St,40.73520838045357,-74.04696375131607,11,8,19,3,3,0
+weekend_afternoon,JC006,Warren St,40.7211236,-74.03805095,10,8,18,2,2,0
+weekend_afternoon,JC002,Paulus Hook,40.7141454,-74.0335519,5,12,17,-7,0,7
+weekend_afternoon,JC014,Columbus Drive,40.71835519823214,-74.03891444206238,9,8,17,1,1,0
+weekend_afternoon,HB105,City Hall - Washington St & 1 St,40.73736,-74.03097,10,6,16,4,4,0
+weekend_afternoon,HB401,Southwest Park - Jackson St & Observer Hwy,40.73755127245804,-74.04166370630264,9,7,16,2,2,0
+weekend_afternoon,HB603,8 St & Washington St,40.74598388291562,-74.02819901704788,7,9,16,-2,0,2
+weekend_afternoon,JC023,Brunswick St,40.7241765,-74.0506564,6,10,16,-4,0,4
+weekend_afternoon,JC104,Harborside,40.7192517,-74.034234,8,8,16,0,0,0
+weekend_afternoon,JC059,Heights Elevator,40.74871594538023,-74.04044330120087,9,6,15,3,3,0
+weekend_afternoon,JC103,Journal Square,40.73367,-74.0625,7,8,15,-1,0,1
+weekend_afternoon,HB302,6 St & Grand St,40.7443978330956,-74.03450086712837,5,9,14,-4,0,4
+weekend_afternoon,HB402,Madison St & 1 St,40.73879,-74.0393,5,9,14,-4,0,4
+weekend_afternoon,JC009,Hamilton Park,40.727595966,-74.044247311,6,8,14,-2,0,2
+weekend_afternoon,HB409,Clinton St & Newark St,40.73743,-74.03571,6,7,13,-1,0,1
+weekend_afternoon,HB602,Stevens - River Ter & 6 St,40.74313282710551,-74.02698867022991,10,3,13,7,7,0
+weekend_afternoon,JC020,Baldwin at Montgomery,40.7236589,-74.0641943,6,7,13,-1,0,1
+weekend_afternoon,HB505,Willow Ave & 12 St,40.7518674823282,-74.03037697076797,3,9,12,-6,0,6
+weekend_afternoon,HB601,Church Sq Park - 5 St & Park Ave,40.74265933273143,-74.03223305940628,8,4,12,4,4,0
+weekend_afternoon,JC003,City Hall,40.7177325,-74.043845,8,4,12,4,4,0
+weekend_afternoon,JC081,Brunswick & 6th,40.72601172964625,-74.05038893222809,6,5,11,1,1,0
+weekend_afternoon,JC093,Fairmount Ave,40.72572613742557,-74.07195925712585,1,10,11,-9,0,9
+weekend_afternoon,JC095,Bergen Ave,40.722103786686034,-74.07145500183105,7,4,11,3,3,0
+weekend_afternoon,JC102,Grand St,40.71517767732029,-74.03768330812454,5,6,11,-1,0,1
+weekend_afternoon,HB404,Mama Johnson Field - 4 St & Jackson St,40.74313993965626,-74.04004096984863,3,7,10,-4,0,4
+weekend_afternoon,HB407,Adams St & 2 St,40.73981372311843,-74.03690412640572,5,5,10,0,0,0
+weekend_afternoon,JC022,Oakland Ave,40.7376037,-74.0524783,3,7,10,-4,0,4
+weekend_afternoon,JC072,Morris Canal,40.7124188237569,-74.03852552175522,6,4,10,2,2,0
+weekend_afternoon,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,2,7,9,-5,0,5
+weekend_afternoon,JC076,Dixon Mills,40.721630142638354,-74.04996782541275,2,7,9,-5,0,5
+weekend_afternoon,HB304,7 St & Monroe St,40.74641264837719,-74.03797701001167,4,4,8,0,0,0
+weekend_afternoon,HB408,Marshall St & 2 St,40.740802,-74.042521,6,2,8,4,4,0
+weekend_afternoon,JC019,Hilltop,40.7311689,-74.0575736,4,4,8,0,0,0
+weekend_afternoon,JC024,Pershing Field,40.742677141,-74.051788633,3,5,8,-2,0,2
+weekend_afternoon,JC078,Lafayette Park,40.71346382669195,-74.06285852193832,3,5,8,-2,0,2
+weekend_afternoon,HB301,4 St & Grand St,40.7422579775645,-74.03511106967926,3,4,7,-1,0,1
+weekend_afternoon,HB608,2 St & Park Ave,40.73915272763701,-74.0330819785595,5,2,7,3,3,0
+weekend_afternoon,JC038,Essex Light Rail,40.7127742,-74.0364857,7,0,7,7,7,0
+weekend_afternoon,JC057,Riverview Park,40.7443187,-74.0439909,3,4,7,-1,0,1
+weekend_afternoon,JC080,Leonard Gordon Park,40.74590996631558,-74.0572714805603,2,5,7,-3,0,3
+weekend_afternoon,JC084,Communipaw & Berry Lane,40.71435836870427,-74.06661093235016,3,4,7,-1,0,1
+weekend_afternoon,JC108,Bergen Ave & Stegman St,40.70657545063453,-74.0867006778717,3,4,7,-1,0,1
+weekend_afternoon,JC110,JC Medical Center,40.71539114317,-74.04969155788422,5,2,7,3,3,0
+weekend_afternoon,HB508,Monroe St & 11 St,40.7501091128573,-74.036636745998,2,3,5,-1,0,1
+weekend_afternoon,JC055,McGinley Square,40.7253399253558,-74.06762212514877,2,3,5,-1,0,1
+weekend_afternoon,JC065,Dey St,40.737711,-74.066921,3,2,5,1,1,0
+weekend_afternoon,JC074,Jersey & 3rd,40.72333158646436,-74.04595255851744,3,2,5,1,1,0
+weekend_afternoon,JC077,Astor Place,40.71928220070702,-74.07126188278198,1,4,5,-3,0,3
+weekend_afternoon,JC097,York St & Marin Blvd,40.716615000830494,-74.0424120426178,0,5,5,-5,0,5
+weekend_afternoon,JC099,Montgomery St,40.71942,-74.05099,2,3,5,-1,0,1
+weekend_afternoon,HB610,Adams St & 12 St,40.751889392240685,-74.03329162748534,0,4,4,-4,0,4
+weekend_afternoon,JC034,Christ Hospital,40.734785818,-74.050443636,2,2,4,0,0,0
+weekend_afternoon,JC063,Jackson Square,40.71113,-74.0789,0,3,3,-3,0,3
+weekend_afternoon,JC075,Monmouth & 6th,40.72568548362901,-74.04879033565521,1,2,3,-1,0,1
+weekend_afternoon,JC027,Jersey & 6th St,40.72528910781132,-74.04557168483734,1,1,2,0,0,0
+weekend_afternoon,JC051,Union St,40.7182113,-74.0836394,0,2,2,-2,0,2
+weekend_afternoon,4920.13,South St & Broad St,40.70188858913366,-74.01089876890182,1,0,1,1,1,0
+weekend_afternoon,JC018,5 Corners Library,40.73496102000952,-74.0595030784607,1,0,1,1,1,0
+weekend_afternoon,JC094,Glenwood Ave,40.72755146730012,-74.07106071710587,0,1,1,-1,0,1
+weekend_afternoon,JC107,Grant Ave & MLK Dr,40.70919832245443,-74.08084273338318,1,0,1,1,1,0
+weekend_evening,JC098,Washington St,40.7242941,-74.0354826,30,23,53,7,7,0
+weekend_evening,JC008,Newport Pkwy,40.7287448,-74.0321082,25,26,51,-1,0,1
+weekend_evening,JC013,Marin Light Rail,40.71458403535893,-74.04281705617905,24,26,50,-2,0,2
+weekend_evening,JC115,Grove St PATH,40.71941,-74.04309,19,25,44,-6,0,6
+weekend_evening,HB101,Hoboken Terminal - Hudson St & Hudson Pl,40.73593758446329,-74.03030455112457,19,24,43,-5,0,5
+weekend_evening,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,40.73698221818716,-74.02778059244156,24,18,42,6,6,0
+weekend_evening,JC009,Hamilton Park,40.727595966,-74.044247311,25,15,40,10,10,0
+weekend_evening,HB201,12 St & Sinatra Dr N,40.75060414236896,-74.02402013540268,18,21,39,-3,0,3
+weekend_evening,JC052,Liberty Light Rail,40.7112423,-74.0557013,18,21,39,-3,0,3
+weekend_evening,HB106,River St & Newark St,40.73672227316332,-74.02900660353771,22,16,38,6,6,0
+weekend_evening,HB611,4 St & River St,40.7408139,-74.0274062,19,17,36,2,2,0
+weekend_evening,JC014,Columbus Drive,40.71835519823214,-74.03891444206238,18,17,35,1,1,0
+weekend_evening,JC116,Exchange Pl,40.71636596185077,-74.034343957901,17,18,35,-1,0,1
+weekend_evening,JC006,Warren St,40.7211236,-74.03805095,10,20,30,-10,0,10
+weekend_evening,HB202,14 St Ferry - 14 St & Shipyard Ln,40.75296063046496,-74.02435272932053,15,13,28,2,2,0
+weekend_evening,HB502,11 St & Washington St,40.74998490907138,-74.02715027332306,13,15,28,-2,0,2
+weekend_evening,JC032,Newark Ave,40.72152515,-74.046304543,19,7,26,12,12,0
+weekend_evening,HB501,Columbus Park - Clinton St & 9 St,40.74816121065146,-74.0324530005455,13,11,24,2,2,0
+weekend_evening,HB609,River St & 1 St,40.73721535335381,-74.02886540972803,13,11,24,2,2,0
+weekend_evening,JC105,Hoboken Ave at Monmouth St,40.73520838045357,-74.04696375131607,12,11,23,1,1,0
+weekend_evening,HB603,8 St & Washington St,40.74598388291562,-74.02819901704788,12,10,22,2,2,0
+weekend_evening,HB105,City Hall - Washington St & 1 St,40.73736,-74.03097,9,11,20,-2,0,2
+weekend_evening,HB602,Stevens - River Ter & 6 St,40.74313282710551,-74.02698867022991,8,10,18,-2,0,2
+weekend_evening,HB608,2 St & Park Ave,40.73915272763701,-74.0330819785595,9,9,18,0,0,0
+weekend_evening,JC002,Paulus Hook,40.7141454,-74.0335519,6,12,18,-6,0,6
+weekend_evening,JC035,Van Vorst Park,40.71848892,-74.047726625,10,8,18,2,2,0
+weekend_evening,HB305,9 St HBLR - Jackson St & 8 St,40.74790720968899,-74.03841152787209,7,10,17,-3,0,3
+weekend_evening,HB601,Church Sq Park - 5 St & Park Ave,40.74265933273143,-74.03223305940628,7,10,17,-3,0,3
+weekend_evening,JC081,Brunswick & 6th,40.72601172964625,-74.05038893222809,6,11,17,-5,0,5
+weekend_evening,HB506,Grand St & 14 St,40.75409,-74.0316,7,9,16,-2,0,2
+weekend_evening,HB612,Newark St & Washington St,40.73681,-74.0309,8,7,15,1,1,0
+weekend_evening,JC110,JC Medical Center,40.71539114317,-74.04969155788422,9,6,15,3,3,0
+weekend_evening,HB203,Bloomfield St & 15 St,40.75453,-74.02658,7,7,14,0,0,0
+weekend_evening,JC024,Pershing Field,40.742677141,-74.051788633,6,8,14,-2,0,2
+weekend_evening,JC074,Jersey & 3rd,40.72333158646436,-74.04595255851744,8,6,14,2,2,0
+weekend_evening,JC104,Harborside,40.7192517,-74.034234,7,7,14,0,0,0
+weekend_evening,JC109,Bergen Ave & Sip Ave,40.73100888698729,-74.06443700194359,3,11,14,-8,0,8
+weekend_evening,HB302,6 St & Grand St,40.7443978330956,-74.03450086712837,7,6,13,1,1,0
+weekend_evening,HB402,Madison St & 1 St,40.73879,-74.0393,7,6,13,1,1,0
+weekend_evening,HB505,Willow Ave & 12 St,40.7518674823282,-74.03037697076797,7,6,13,1,1,0
+weekend_evening,JC003,City Hall,40.7177325,-74.043845,6,7,13,-1,0,1
+weekend_evening,HB401,Southwest Park - Jackson St & Observer Hwy,40.73755127245804,-74.04166370630264,6,6,12,0,0,0
+weekend_evening,JC023,Brunswick St,40.7241765,-74.0506564,7,5,12,2,2,0
+weekend_evening,JC097,York St & Marin Blvd,40.716615000830494,-74.0424120426178,10,2,12,8,8,0
+weekend_evening,HB407,Adams St & 2 St,40.73981372311843,-74.03690412640572,8,3,11,5,5,0
+weekend_evening,JC038,Essex Light Rail,40.7127742,-74.0364857,5,6,11,-1,0,1
+weekend_evening,JC057,Riverview Park,40.7443187,-74.0439909,4,7,11,-3,0,3
+weekend_evening,HB301,4 St & Grand St,40.7422579775645,-74.03511106967926,6,4,10,2,2,0
+weekend_evening,HB404,Mama Johnson Field - 4 St & Jackson St,40.74313993965626,-74.04004096984863,5,5,10,0,0,0
+weekend_evening,JC019,Hilltop,40.7311689,-74.0575736,7,3,10,4,4,0
+weekend_evening,JC053,Lincoln Park,40.7246050998869,-74.07840594649315,6,4,10,2,2,0
+weekend_evening,JC055,McGinley Square,40.7253399253558,-74.06762212514877,5,5,10,0,0,0
+weekend_evening,JC072,Morris Canal,40.7124188237569,-74.03852552175522,5,5,10,0,0,0
+weekend_evening,JC099,Montgomery St,40.71942,-74.05099,5,4,9,1,1,0
+weekend_evening,JC102,Grand St,40.71517767732029,-74.03768330812454,5,4,9,1,1,0
+weekend_evening,HB409,Clinton St & Newark St,40.73743,-74.03571,3,5,8,-2,0,2
+weekend_evening,HB508,Monroe St & 11 St,40.7501091128573,-74.036636745998,4,4,8,0,0,0
+weekend_evening,JC084,Communipaw & Berry Lane,40.71435836870427,-74.06661093235016,5,3,8,2,2,0
+weekend_evening,JC103,Journal Square,40.73367,-74.0625,4,4,8,0,0,0
+weekend_evening,HB408,Marshall St & 2 St,40.740802,-74.042521,0,7,7,-7,0,7
+weekend_evening,JC075,Monmouth & 6th,40.72568548362901,-74.04879033565521,5,2,7,3,3,0
+weekend_evening,JC078,Lafayette Park,40.71346382669195,-74.06285852193832,2,5,7,-3,0,3
+weekend_evening,JC018,5 Corners Library,40.73496102000952,-74.0595030784607,2,4,6,-2,0,2
+weekend_evening,JC027,Jersey & 6th St,40.72528910781132,-74.04557168483734,4,2,6,2,2,0
+weekend_evening,JC022,Oakland Ave,40.7376037,-74.0524783,3,2,5,1,1,0
+weekend_evening,JC059,Heights Elevator,40.74871594538023,-74.04044330120087,3,1,4,2,2,0
+weekend_evening,JC076,Dixon Mills,40.721630142638354,-74.04996782541275,1,3,4,-2,0,2
+weekend_evening,JC108,Bergen Ave & Stegman St,40.70657545063453,-74.0867006778717,1,3,4,-2,0,2
+weekend_evening,HB303,Clinton St & 7 St,40.74542,-74.03332,2,1,3,1,1,0
+weekend_evening,HB610,Adams St & 12 St,40.751889392240685,-74.03329162748534,0,3,3,-3,0,3
+weekend_evening,JC020,Baldwin at Montgomery,40.7236589,-74.0641943,2,1,3,1,1,0
+weekend_evening,JC034,Christ Hospital,40.734785818,-74.050443636,1,2,3,-1,0,1
+weekend_evening,JC051,Union St,40.7182113,-74.0836394,2,1,3,1,1,0
+weekend_evening,JC093,Fairmount Ave,40.72572613742557,-74.07195925712585,1,2,3,-1,0,1
+weekend_evening,JC094,Glenwood Ave,40.72755146730012,-74.07106071710587,0,3,3,-3,0,3
+weekend_evening,5297.02,Vesey Pl & River Terrace,40.7153379,-74.01658354,2,0,2,2,2,0
+weekend_evening,HB304,7 St & Monroe St,40.74641264837719,-74.03797701001167,1,1,2,0,0,0
+weekend_evening,JC063,Jackson Square,40.71113,-74.0789,2,0,2,2,2,0
+weekend_evening,JC065,Dey St,40.737711,-74.066921,0,2,2,-2,0,2
+weekend_evening,JC077,Astor Place,40.71928220070702,-74.07126188278198,1,1,2,0,0,0
+weekend_evening,JC080,Leonard Gordon Park,40.74590996631558,-74.0572714805603,0,2,2,-2,0,2
+weekend_evening,JC095,Bergen Ave,40.722103786686034,-74.07145500183105,1,1,2,0,0,0
+weekend_evening,JC107,Grant Ave & MLK Dr,40.70919832245443,-74.08084273338318,0,2,2,-2,0,2

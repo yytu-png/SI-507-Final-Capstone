@@ -1,0 +1,9 @@
+data/raw/
+.jupyter-runtime/
+.ipynb_checkpoints/
+.pytest_cache/
+__pycache__/
+.venv/
+*.mp4
+*.pdf
+*.zip
